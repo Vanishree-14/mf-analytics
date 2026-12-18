@@ -1,0 +1,7 @@
+code,expected,actual,name_match,rows
+125497,HDFC Top 100 Direct,SBI SMALL CAP FUND - Direct Plan - Growth,False,3229
+119551,SBI Bluechip,Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment,False,3372
+120503,ICICI Bluechip,Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option,False,3444
+118632,Nippon Large Cap,Nippon India Large Cap Fund - Direct Plan - Growth Option,True,3435
+119092,Axis Bluechip,HDFC Money Market Fund - Direct Plan - Growth Option,False,3701
+120841,Kotak Bluechip,Quant Mid Cap Fund - Direct Plan - Growth Option,False,3438
