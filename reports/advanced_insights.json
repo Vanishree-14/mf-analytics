@@ -1,0 +1,24 @@
+{
+  "insights": [
+    {
+      "text": "The schemes with the largest 95% daily VaR are SBI Small Cap Fund (D) (VaR -2.69%, CVaR -3.24%), Axis Small Cap Fund (R) (VaR -2.62%, CVaR -3.17%), ABSL Small Cap Fund (R) (VaR -2.60%, CVaR -3.25%); the safest is ICICI Pru Liquid Fund (R) (VaR -0.02%). On their worst 5% of days the riskiest scheme lost 3.24% on average.",
+      "refs": "var_cvar_report.csv, var_cvar_chart.png"
+    },
+    {
+      "text": "On the last date, the 90-day rolling Sharpe of the five largest equity funds ranges from -1.44 (UTI Mid Cap Fund (R)) to 3.06 (Kotak Emerging Equity Fund (R)); Mirae Asset Emerging Bluechip Fund (R) was the least stable (standard deviation of 1.79 over the period).",
+      "refs": "rolling_sharpe_chart.png"
+    },
+    {
+      "text": "The 2024 cohort invested the most (₹225.8 Cr from 4,803 investors; others: 2025: ₹1.9 Cr), and its most-funded scheme is Axis Small Cap Fund (R). Average SIP size is ₹10,997 to ₹13,505 across cohorts.",
+      "refs": "cohort_analysis.csv, cohort_analysis_chart.png"
+    },
+    {
+      "text": "1,362 of 4,762 SIP investors have 6+ SIPs; their average gap is 64.9 days, and 1,332 (97.8%) are at-risk (average gap above 35 days), a continuity rate of 2.2%.",
+      "refs": "sip_continuity.csv, sip_gap_distribution.png"
+    },
+    {
+      "text": "Across 34 equity funds, Axis Bluechip Fund (R) is the most sector-concentrated (HHI 2,968, IT at 49% of its disclosed holdings) and UTI Mid Cap Fund (R) the most diversified (HHI 1,241); the median fund scores 2,042.",
+      "refs": "hhi_by_fund.csv, sector_hhi_chart.png"
+    }
+  ]
+}
