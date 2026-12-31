@@ -1,0 +1,7 @@
+metric,value,unit,source
+Industry AUM,81.0,lakh crore,Capstone brief (Dec 2025)
+Industry schemes,1908.0,count,Capstone brief (Dec 2025)
+Top-10 AMC AUM (latest),62.74,lakh crore,03_aum_by_fund_house
+SIP inflow (latest month),31002.0,crore,04_monthly_sip_inflows
+SIP inflow (peak month),31002.0,crore,04_monthly_sip_inflows
+Folios (latest),26.12,crore,06_industry_folio_count

@@ -1,0 +1,41 @@
+amfi_code,scheme_name,short_name,fund_house,category,sub_category,plan,launch_date,benchmark,expense_ratio_pct,exit_load_pct,fund_manager,risk_category
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Bluechip Fund (R),SBI Mutual Fund,Equity,Large Cap,Regular,2006-02-14,NIFTY 100 TRI,1.54,1.0,Sohini Andani,Moderate
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Bluechip Fund (D),SBI Mutual Fund,Equity,Large Cap,Direct,2013-01-01,NIFTY 100 TRI,0.66,1.0,Sohini Andani,Moderate
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Small Cap Fund (R),SBI Mutual Fund,Equity,Small Cap,Regular,2009-09-09,BSE 250 SmallCap TRI,1.43,1.0,R. Srinivasan,Very High
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Small Cap Fund (D),SBI Mutual Fund,Equity,Small Cap,Direct,2013-01-01,BSE 250 SmallCap TRI,0.72,1.0,R. Srinivasan,Very High
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Magnum Gilt Fund (R),SBI Mutual Fund,Debt,Gilt,Regular,2000-12-30,CRISIL Dynamic Gilt Index,0.77,0.0,Dinesh Ahuja,Low
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Top 100 Fund (R),HDFC Mutual Fund,Equity,Large Cap,Regular,1996-09-11,NIFTY 100 TRI,1.55,1.0,Rahul Baijal,Moderate
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Top 100 Fund (D),HDFC Mutual Fund,Equity,Large Cap,Direct,2013-01-01,NIFTY 100 TRI,0.92,1.0,Rahul Baijal,Moderate
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mid-Cap Opportunities Fund (R),HDFC Mutual Fund,Equity,Mid Cap,Regular,2007-06-25,NIFTY Midcap 150 TRI,1.38,1.0,Chirag Setalvad,High
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mid-Cap Opportunities Fund (D),HDFC Mutual Fund,Equity,Mid Cap,Direct,2013-01-01,NIFTY Midcap 150 TRI,0.78,1.0,Chirag Setalvad,High
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Short Term Debt Fund (R),HDFC Mutual Fund,Debt,Short Duration,Regular,2002-06-25,CRISIL Short Term Bond Index,0.56,0.5,Anil Bamboli,Low
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Pru Bluechip Fund (R),ICICI Prudential Mutual Fund,Equity,Large Cap,Regular,2008-05-23,NIFTY 100 TRI,1.42,1.0,Anish Tawakley,Moderate
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Pru Bluechip Fund (D),ICICI Prudential Mutual Fund,Equity,Large Cap,Direct,2013-01-01,NIFTY 100 TRI,0.8,1.0,Anish Tawakley,Moderate
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Pru Midcap Fund (R),ICICI Prudential Mutual Fund,Equity,Mid Cap,Regular,2004-10-28,NIFTY Midcap 150 TRI,1.36,1.0,Sankaran Naren,High
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Pru Value Discovery Fund (R),ICICI Prudential Mutual Fund,Equity,Value,Regular,2004-08-16,NIFTY 500 TRI,1.41,1.0,Sankaran Naren,Moderately High
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Pru Liquid Fund (R),ICICI Prudential Mutual Fund,Debt,Liquid,Regular,2001-11-17,CRISIL Liquid Fund AI Index,0.74,0.0,Rahul Goswami,Low
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India Large Cap Fund (R),Nippon India Mutual Fund,Equity,Large Cap,Regular,2004-08-08,NIFTY 100 TRI,1.51,1.0,Sailesh Raj Bhan,Moderate
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India Large Cap Fund (D),Nippon India Mutual Fund,Equity,Large Cap,Direct,2013-01-01,NIFTY 100 TRI,0.72,1.0,Sailesh Raj Bhan,Moderate
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India Small Cap Fund (R),Nippon India Mutual Fund,Equity,Small Cap,Regular,2010-09-16,BSE 250 SmallCap TRI,1.53,1.0,Samir Rachh,Very High
+118635,Nippon India ETF Nifty 50 BeES,Nippon India ETF Nifty 50 BeES (D),Nippon India Mutual Fund,Equity,Index/ETF,Direct,2001-12-28,NIFTY 50 TRI,0.89,0.0,Vishal Jain,Moderate
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India Gilt Securities Fund (R),Nippon India Mutual Fund,Debt,Gilt,Regular,1999-08-19,CRISIL Dynamic Gilt Index,0.55,0.0,Vivek Sharma,Low
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Bluechip Fund (R),Kotak Mahindra Mutual Fund,Equity,Large Cap,Regular,2005-12-29,NIFTY 100 TRI,1.59,1.0,Harsha Upadhyaya,Moderate
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Emerging Equity Fund (R),Kotak Mahindra Mutual Fund,Equity,Mid Cap,Regular,2007-03-30,NIFTY Midcap 150 TRI,1.56,1.0,Pankaj Tibrewal,High
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Flexicap Fund (R),Kotak Mahindra Mutual Fund,Equity,Flexi Cap,Regular,2009-08-11,NIFTY 500 TRI,1.45,1.0,Pankaj Tibrewal,Moderately High
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Liquid Fund (R),Kotak Mahindra Mutual Fund,Debt,Liquid,Regular,2004-03-03,CRISIL Liquid Fund AI Index,0.6,0.0,Deepak Agrawal,Low
+119092,Axis Bluechip Fund - Regular - Growth,Axis Bluechip Fund (R),Axis Mutual Fund,Equity,Large Cap,Regular,2010-01-05,NIFTY 100 TRI,1.64,1.0,Shreyash Devalkar,Moderate
+119093,Axis Bluechip Fund - Direct - Growth,Axis Bluechip Fund (D),Axis Mutual Fund,Equity,Large Cap,Direct,2013-01-01,NIFTY 100 TRI,0.75,1.0,Shreyash Devalkar,Moderate
+119094,Axis Midcap Fund - Regular - Growth,Axis Midcap Fund (R),Axis Mutual Fund,Equity,Mid Cap,Regular,2011-02-18,NIFTY Midcap 50 TRI,1.38,1.0,Jinesh Gopani,High
+119095,Axis Small Cap Fund - Regular - Growth,Axis Small Cap Fund (R),Axis Mutual Fund,Equity,Small Cap,Regular,2013-11-29,BSE 250 SmallCap TRI,1.38,1.0,Anupam Tiwari,Very High
+101206,ABSL Frontline Equity Fund - Regular - Growth,ABSL Frontline Equity Fund (R),Aditya Birla Sun Life Mutual Fund,Equity,Large Cap,Regular,2002-08-30,NIFTY 100 TRI,1.6,1.0,Mahesh Patil,Moderate
+101207,ABSL Small Cap Fund - Regular - Growth,ABSL Small Cap Fund (R),Aditya Birla Sun Life Mutual Fund,Equity,Small Cap,Regular,2007-05-31,BSE 250 SmallCap TRI,1.53,1.0,Mircea Ciobanu,Very High
+101208,ABSL Liquid Fund - Regular - Growth,ABSL Liquid Fund (R),Aditya Birla Sun Life Mutual Fund,Debt,Liquid,Regular,2000-04-17,CRISIL Liquid Fund AI Index,0.79,0.0,Maneesh Dangi,Low
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Nifty 50 Index Fund (R),UTI Mutual Fund,Equity,Index,Regular,2000-03-06,NIFTY 50 TRI,1.57,0.0,Sharwan Kumar Goyal,Moderate
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mid Cap Fund (R),UTI Mutual Fund,Equity,Mid Cap,Regular,2004-04-07,NIFTY Midcap 150 TRI,1.51,1.0,V Srivatsa,High
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Flexi Cap Fund (R),UTI Mutual Fund,Equity,Flexi Cap,Regular,2005-05-18,NIFTY 500 TRI,1.64,1.0,Ajay Tyagi,Moderately High
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset Large Cap Fund (R),Mirae Asset Mutual Fund,Equity,Large Cap,Regular,2008-04-04,NIFTY 100 TRI,1.46,1.0,Gaurav Misra,Moderate
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset Emerging Bluechip Fund (R),Mirae Asset Mutual Fund,Equity,Large & Mid Cap,Regular,2010-07-09,NIFTY Large Midcap 250 TRI,1.52,1.0,Neelesh Surana,Moderately High
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset Tax Saver Fund (R),Mirae Asset Mutual Fund,Equity,ELSS,Regular,2015-12-28,NIFTY 500 TRI,1.6,1.0,Neelesh Surana,High
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Top 100 Equity Fund (R),DSP Mutual Fund,Equity,Large Cap,Regular,2003-03-10,NIFTY 100 TRI,1.54,1.0,Apoorva Shah,Moderate
+149323,DSP Midcap Fund - Regular - Growth,DSP Midcap Fund (R),DSP Mutual Fund,Equity,Mid Cap,Regular,2006-11-16,NIFTY Midcap 150 TRI,1.61,1.0,Vinit Sambre,High
+149324,DSP Small Cap Fund - Regular - Growth,DSP Small Cap Fund (R),DSP Mutual Fund,Equity,Small Cap,Regular,2007-06-14,BSE 250 SmallCap TRI,1.52,1.0,Vinit Sambre,Very High
